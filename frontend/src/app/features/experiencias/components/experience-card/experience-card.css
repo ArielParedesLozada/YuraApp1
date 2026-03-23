@@ -2,11 +2,41 @@
   background: #f5f5f5;
   padding: 15px;
   border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.texto {
+  margin-bottom: 10px;
 }
 
 .fecha {
-  display: block;
-  margin-top: 10px;
   font-size: 12px;
   color: gray;
+  margin-bottom: 10px;
+}
+
+/* Acciones */
+.actions {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.action-btn:hover {
+  color: #4CAF50;
+  transform: scale(1.1);
 }
