@@ -1,0 +1,20 @@
+<div class="container">
+  <h1>Experiencias Anónimas</h1>
+
+  <p class="subtitle">
+    Este es un espacio seguro donde las personas comparten sus experiencias.
+  </p>
+
+  <div class="experiences-list">
+    @for (exp of experiencias; track $index) {
+    <app-experience-card [texto]="exp.texto" [fecha]="exp.fecha">
+    </app-experience-card>
+    }
+  </div>
+
+  <div class="cta">
+    <a routerLink="/contacto" class="btn-primary">
+      Hablar con un asistente
+    </a>
+  </div>
+</div>

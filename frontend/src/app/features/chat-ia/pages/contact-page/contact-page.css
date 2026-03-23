@@ -1,0 +1,24 @@
+.container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.subtitle {
+  color: #666;
+}
+
+.chat-placeholder {
+  margin-top: 30px;
+  padding: 40px;
+  border: 2px dashed #ccc;
+  border-radius: 10px;
+}
+
+.back-link {
+  display: block;
+  margin-top: 20px;
+  color: #4CAF50;
+  text-decoration: none;
+}
